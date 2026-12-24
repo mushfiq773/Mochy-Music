@@ -1,3 +1,6 @@
+// Fiqo Music — a fork built on top of Mochy-Music by realidkroo (https://github.com/realidkroo/Mochy-Music),
+// which itself is based on ViviMusic and Metrolist. Modified on 25 December 2026. Licensed under GPL-3.0.
+
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import com.android.build.api.dsl.ApplicationExtension
 import java.util.Properties
@@ -30,8 +33,7 @@ extensions.configure<ApplicationExtension> {
     ndkVersion = "27.0.12077973"
 
     defaultConfig {
-        // a new id since 10.0.0's own key, so it installs next to the old debug-key mochy and people can still back that one up
-        applicationId = "com.mochy.mochymusic"
+        applicationId = "com.fiqo.music"
         minSdk = 24
         targetSdk = 37
         versionCode = 87
@@ -40,9 +42,9 @@ extensions.configure<ApplicationExtension> {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
 
-        // LastFM API keys from local.properties locally, GitHub Secrets on CI. never commit them
-        val lastFmKey = localProperties.getProperty("LASTFM_API_KEY") ?: System.getenv("LASTFM_API_KEY") ?: ""
-        val lastFmSecret = localProperties.getProperty("LASTFM_SECRET") ?: System.getenv("LASTFM_SECRET") ?: ""
+        // LastFM API keys are read ONLY from local.properties. never commit them
+        val lastFmKey = localProperties.getProperty("LASTFM_API_KEY") ?: ""
+        val lastFmSecret = localProperties.getProperty("LASTFM_SECRET") ?: ""
 
         buildConfigField("String", "LASTFM_API_KEY", "\"$lastFmKey\"")
         buildConfigField("String", "LASTFM_SECRET", "\"$lastFmSecret\"")
@@ -124,12 +126,11 @@ extensions.configure<ApplicationExtension> {
         buildConfigField("String", "LIBREFM_API_KEY", "\"$libreFmKey\"")
         buildConfigField("String", "LIBREFM_SECRET", "\"$libreFmSecret\"")
 
-        // the discord app mochy signs in throught, discord sends the login back to the discord callback so the manifest needs the id too, and without one the discord page says so instead of opening a login that can't come back
-        val discordClientId = localProperties.getProperty("DISCORD_CLIENT_ID")
-            ?: System.getenv("DISCORD_CLIENT_ID") ?: ""
+        // Discord client ID is read ONLY from local.properties; without one the Discord page says it isn't configured
+        val discordClientId = localProperties.getProperty("DISCORD_CLIENT_ID") ?: ""
         buildConfigField("String", "DISCORD_CLIENT_ID", "\"$discordClientId\"")
         manifestPlaceholders["discordRedirectScheme"] =
-            if (discordClientId.isNotBlank()) "discord-$discordClientId" else "mochy-discord-unset"
+            if (discordClientId.isNotBlank()) "discord-$discordClientId" else "fiqo-discord-unset"
 
         // the dropbox and microsoft apps cloud backups sign in through (setup in docs/notes/backup.md), a blank one shows "not set up"
         val dropboxAppKey = localProperties.getProperty("DROPBOX_APP_KEY") ?: System.getenv("DROPBOX_APP_KEY") ?: ""

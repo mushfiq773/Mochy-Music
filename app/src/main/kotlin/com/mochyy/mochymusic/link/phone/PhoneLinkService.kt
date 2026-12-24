@@ -153,7 +153,7 @@ class PhoneLinkService : Service() {
             android.app.PendingIntent.FLAG_IMMUTABLE or android.app.PendingIntent.FLAG_UPDATE_CURRENT,
         )
         return NotificationCompat.Builder(this, ChannelId)
-            .setSmallIcon(R.drawable.mochy_notification)
+            .setSmallIcon(R.drawable.ic_fiqo_notification)
             .setContentTitle(title)
             .setContentText(text)
             .setContentIntent(open)

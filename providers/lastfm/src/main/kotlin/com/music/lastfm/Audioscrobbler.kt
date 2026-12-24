@@ -157,7 +157,7 @@ class Audioscrobbler(
         /** the most plays one track.scrobble request takes */
         const val MAX_BATCH = 50
 
-        private const val USER_AGENT = "Mochy"
+        private const val USER_AGENT = "FiqoMusic"
 
         // host injects its pooled okhttp client so scrobbling shares connection pool and dispatcher threads
         @Volatile

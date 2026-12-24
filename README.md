@@ -2,22 +2,28 @@
 
 <div align="center">
 
-  <sub>Mochy is a free and open-source music streaming app for Android. It's still in development so expect some bugs!! :3</sub>
+  <h1>Fiqo Music</h1>
+  <sub>Fiqo Music is a modified version of Mochy-Music by realidkroo, which is based on ViviMusic. Modified on 25 December 2026. Licensed under GPL-3.0.</sub>
+
+  <br><br>
+  <sub>A free and open-source music streaming app for Android.</sub>
   
   <div style="display: flex; gap: 0.5rem; align-items: center;">
-    <a href="https://github.com/realidkroo/mochy-music/releases"><img src="https://shieldcn.dev/github/downloads/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=fab387" alt="Downloads counter" /></a>
-    <a href="https://github.com/realidkroo/mochy-music/stargazers"><img src="https://shieldcn.dev/github/stars/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=f9e2af" alt="Stars counter" /></a>
-    <a href="https://github.com/realidkroo/mochy-music/releases"><img src="https://shieldcn.dev/badge/Android-8.0%2B-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logo=android&logoColor=94e2d5" alt="Android 8.0+" /></a>
-    <a href="https://github.com/realidkroo/mochy-music/releases/latest"><img src="https://shieldcn.dev/github/release/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=cba6f7" alt="Latest release" /></a>
-    <a href="https://discord.gg/4DAafDMxZb"><img src="https://shieldcn.dev/badge/Discord-Join%20Server-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logo=discord&logoColor=b4befe" alt="Mochy's bar, our Discord server" /></a>
+    <a href="https://github.com/mushfiq773/Mochy-Music/releases"><img src="https://shieldcn.dev/github/downloads/mushfiq773/Mochy-Music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=fab387" alt="Downloads counter" /></a>
+    <a href="https://github.com/mushfiq773/Mochy-Music/stargazers"><img src="https://shieldcn.dev/github/stars/mushfiq773/Mochy-Music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=f9e2af" alt="Stars counter" /></a>
+    <a href="https://github.com/mushfiq773/Mochy-Music/releases"><img src="https://shieldcn.dev/badge/Android-8.0%2B-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logo=android&logoColor=94e2d5" alt="Android 8.0+" /></a>
+    <a href="https://github.com/mushfiq773/Mochy-Music/releases/latest"><img src="https://shieldcn.dev/github/release/mushfiq773/Mochy-Music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=cba6f7" alt="Latest release" /></a>
   </div>
 </div>
 
 
+> [!NOTE]
+> **Disclaimer:** Fiqo Music is an independent open-source fork of [Mochy-Music](https://github.com/realidkroo/Mochy-Music) by `realidkroo` (which is based on ViviMusic). It is **not affiliated with, endorsed by, or sponsored by** YouTube, YouTube Music, Google, Spotify, Apple, Last.fm, Shazam, Discord, or any other third-party service.
+
 > [!WARNING]
 > <details>
->   <summary>The use of Mochy to access YouTube Music may violate YouTube's Terms of Service.</summary>
->   <p>You use Mochy at your own risk. You are solely responsible for any consequences. Mochy's contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using Mochy, but that does not guarantee your account's safety.</p>
+>   <summary>The use of Fiqo Music to access YouTube Music may violate YouTube's Terms of Service.</summary>
+>   <p>You use Fiqo Music at your own risk. You are solely responsible for any consequences. Contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using the app, but that does not guarantee your account's safety.</p>
 > </details>
 >
 > YouTube Music is region-restricted. If the service is unavailable in your region, you need a [VPN or proxy in a supported region](https://one.one.one.one/) to use the app. [Changing your DNS](https://developers.cloudflare.com/1.1.1.1/setup/) can bypass some blocks.
@@ -32,9 +38,9 @@
 > - If you're having issues downloading try again in Firefox!
 > - NEVER download Mochy from sources other than the app itself, this GitHub, or the [official website](https://mochy.fun)
 
-1. On your phone, download [latest APK](https://github.com/realidkroo/Mochy-Music/releases/latest/download/app-universal-foss-release.apk).
+1. On your phone, download the [latest APK](https://github.com/mushfiq773/Mochy-Music/releases/latest).
 3. After it finishes downloading, install it. You may need to allow for 3rd party APK installations.
-4. Open Mochy - the app will walk you thru setting everything up.
+4. Open Fiqo Music - the app will walk you thru setting everything up.
 
 ## Screenshots!!!
 
@@ -94,12 +100,13 @@ Want to send a fix? Read [CONTRIBUTING](.github/CONTRIBUTING.md).
 > [!WARNING]
 > AI written code is fine, blind AI slop is not. Read it, run it and understand it before you send it.
 
-Found a bug? Report it on [issues](https://github.com/realidkroo/mochy-music/issues) alongside your app version, Android version, exact device model, and what went wrong. Logs (`adb logcat`) and a screenshot/screen recording help a lot.
+Found a bug? Report it on [issues](https://github.com/mushfiq773/Mochy-Music/issues) alongside your app version, Android version, exact device model, and what went wrong. Logs (`adb logcat`) and a screenshot/screen recording help a lot.
 
-## These incredible projects helped Mochy a ton, check them out!
+## These incredible projects helped Fiqo Music (via Mochy-Music) a ton, check them out!
 
 | Project | Creator | Why |
 | --- | --- | --- |
+| [Mochy-Music](https://github.com/realidkroo/Mochy-Music) | [realidkroo](https://github.com/realidkroo) | Upstream app this fork is modified from |
 | [Vivi-music](https://github.com/vivizzz007/vivi-music) | [vivizzz007Z](https://github.com/vivizzz007Z) | What this app is based on |
 | [Metrolist](https://github.com/MetrolistGroup/Metrolist) | [MetrolistGroup](https://github.com/MetrolistGroup) | Base framework |
 | [ArchiveTune](https://github.com/rukamori/ArchiveTune) | [Rukamori](https://github.com/rukamori) | Design and inspiration |
@@ -122,11 +129,11 @@ Found a bug? Report it on [issues](https://github.com/realidkroo/mochy-music/iss
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=realidkroo%2Fmochy-music&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=mushfiq773%2FMochy-Music&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mushfiq773/Mochy-Music&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mushfiq773/Mochy-Music&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mushfiq773/Mochy-Music&type=date&legend=top-left" />
  </picture>
 </a>
 

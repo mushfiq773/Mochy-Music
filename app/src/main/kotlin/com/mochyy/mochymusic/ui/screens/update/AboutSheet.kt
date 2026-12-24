@@ -218,7 +218,7 @@ private val Licenses =
     listOf(
         LicenseEntry(
             tag = "GPL-3.0 · Offline",
-            title = "Mochy Music · GNU General Public License v3.0",
+            title = "Fiqo Music · GNU General Public License v3.0",
             subtitle = "Free and open source software, full license bundled offline",
             url = "$GithubRepoUrl/blob/main/LICENSE",
             assetPath = Gpl3Asset,
@@ -411,7 +411,7 @@ private suspend fun fetchContributors(): List<ContributorEntry> {
                     connectTimeout = 8_000
                     readTimeout = 8_000
                     setRequestProperty("Accept", "application/vnd.github+json")
-                    setRequestProperty("User-Agent", "mochy-android")
+                    setRequestProperty("User-Agent", "fiqo-music-android")
                 }
             try {
                 val arr = JSONArray(conn.inputStream.bufferedReader().use { it.readText() })
@@ -490,7 +490,7 @@ private fun ColumnScope.AboutSheetContent(
     Box(Modifier.fillMaxWidth()) {
         // zero-size layout places the spinning ring behind the top icon without pushing the column down
         VersionRing(
-            text = "MOCHY $installed",
+            text = "FIQO MUSIC $installed",
             scrollProgress = { scrollState.value / ringScrollRangePx },
             modifier =
                 Modifier
@@ -532,7 +532,7 @@ private fun ColumnScope.AboutSheetContent(
                     contentAlignment = Alignment.Center,
                 ) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_mochy_mark),
+                        painter = painterResource(R.drawable.ic_fiqo_splash),
                         contentDescription = null,
                         tint = Color.White,
                         modifier = Modifier.size(38.dp),
@@ -571,6 +571,23 @@ private fun ColumnScope.AboutSheetContent(
                     lineHeight = 19.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = (-0.4).sp,
+                )
+            }
+
+            Spacer(Modifier.height(10.dp))
+            Box(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(20.dp))
+                        .background(MenuRowSurface)
+                        .padding(horizontal = 18.dp, vertical = 14.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.about_fork_notice),
+                    fontSize = 13.sp,
+                    lineHeight = 18.sp,
+                    color = Color.White.copy(alpha = 0.8f),
                 )
             }
 

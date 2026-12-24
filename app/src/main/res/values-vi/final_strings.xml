@@ -2,7 +2,7 @@
 <resources>
     <!-- Clipboard labels -->
     <string name="final_clipboard_streaming_link">Liên kết phát trực tuyến</string>
-    <string name="final_clipboard_room">Mã phòng Mochy</string>
+    <string name="final_clipboard_room">Mã phòng Fiqo Music</string>
 
     <!-- Account import -->
     <string name="final_account_getting_ready">Đang chuẩn bị…</string>

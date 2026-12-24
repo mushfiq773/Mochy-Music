@@ -64,7 +64,7 @@ internal object PhoneLinkNotices {
         manager.notify(
             NoticeId,
             NotificationCompat.Builder(context, ChannelId)
-                .setSmallIcon(R.drawable.mochy_notification)
+                .setSmallIcon(R.drawable.ic_fiqo_notification)
                 .setContentTitle(title)
                 .setContentText(detail)
                 .setContentIntent(open)

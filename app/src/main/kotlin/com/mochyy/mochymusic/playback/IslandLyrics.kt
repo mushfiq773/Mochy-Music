@@ -231,7 +231,7 @@ class IslandLyrics(
     private fun build(title: String, text: String): Notification =
         Notification.Builder(context, if (hyperIsland) HyperChannelId else ChannelId)
             .apply { if (hyperIsland) addExtras(focusExtras(title, text)) }
-            .setSmallIcon(R.drawable.mochy_notification)
+            .setSmallIcon(R.drawable.ic_fiqo_notification)
             .setContentTitle(title)
             .setContentText(text)
             // on hyperos a promoted live update beats the focus template and draws the plain island, so only other phones promote

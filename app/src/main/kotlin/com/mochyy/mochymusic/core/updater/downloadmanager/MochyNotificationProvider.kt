@@ -76,7 +76,7 @@ class MochyNotificationProvider(
 
             builder.setColorized(false)
 
-            builder.setSmallIcon(R.drawable.mochy_notification)
+            builder.setSmallIcon(R.drawable.ic_fiqo_notification)
 
             setRequestPromotedOngoingSafely(builder, true)
 

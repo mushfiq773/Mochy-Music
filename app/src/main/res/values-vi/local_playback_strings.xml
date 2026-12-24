@@ -5,9 +5,9 @@
 
     <!-- Why a song imported from the phone couldn't play -->
     <string name="local_error_file_gone">Tệp của bài hát này không còn trên điện thoại của bạn. Có thể nó đã bị di chuyển hoặc xóa.</string>
-    <string name="local_error_access_lost">Mochy không mở được tệp này nữa. Hãy thêm lại thư mục của nó từ Thư viện để khôi phục.</string>
-    <string name="local_error_permission">Mochy cần quyền đọc nhạc để phát bài hát này</string>
-    <string name="local_error_format">Mochy chưa phát được loại tệp này</string>
+    <string name="local_error_access_lost">Fiqo Music không mở được tệp này nữa. Hãy thêm lại thư mục của nó từ Thư viện để khôi phục.</string>
+    <string name="local_error_permission">Fiqo Music cần quyền đọc nhạc để phát bài hát này</string>
+    <string name="local_error_format">Fiqo Music chưa phát được loại tệp này</string>
     <string name="local_error_damaged">Tệp này có vẻ bị hỏng nên không thể phát</string>
 
     <!-- Local import -->

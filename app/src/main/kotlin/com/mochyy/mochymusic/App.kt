@@ -1,4 +1,6 @@
 // App.kt
+// Fiqo Music started life as a fork of Mochy-Music (https://github.com/realidkroo/Mochy-Music) by realidkroo,
+// based on ViviMusic. Modified on 25 December 2026. Licensed under GPL-3.0.
 
 package com.mochyy.mochymusic
 

@@ -5,9 +5,9 @@
 
     <!-- Why a song imported from the phone couldn't play -->
     <string name="local_error_file_gone">这首歌的文件已不在你的手机上。可能已被移动或删除。</string>
-    <string name="local_error_access_lost">Mochy 无法再打开此文件。请从媒体库中重新添加其所在文件夹以恢复。</string>
-    <string name="local_error_permission">Mochy 需要读取音乐的权限才能播放这首歌</string>
-    <string name="local_error_format">Mochy 暂时还无法播放这种文件</string>
+    <string name="local_error_access_lost">Fiqo Music 无法再打开此文件。请从媒体库中重新添加其所在文件夹以恢复。</string>
+    <string name="local_error_permission">Fiqo Music 需要读取音乐的权限才能播放这首歌</string>
+    <string name="local_error_format">Fiqo Music 暂时还无法播放这种文件</string>
     <string name="local_error_damaged">此文件似乎已损坏，无法播放</string>
 
     <!-- Local import -->

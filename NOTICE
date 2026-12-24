@@ -1,0 +1,16 @@
+NOTICE — Fiqo Music
+
+Fiqo Music is a modified version of Mochy-Music by realidkroo, which is based on ViviMusic. Modified on 25 December 2026. Licensed under GPL-3.0.
+
+Upstream Source & Credits:
+- Mochy-Music by realidkroo (GPL-3.0): https://github.com/realidkroo/Mochy-Music
+- ViviMusic by vivizzz007 (GPL-3.0): https://github.com/vivizzz007/vivi-music
+- Metrolist by MetrolistGroup / Mostafa Alagamy (GPL-3.0): https://github.com/MetrolistGroup/Metrolist
+- InnerTubeX by MetrolistGroup (GPL-3.0): https://github.com/MetrolistGroup/innertubex
+- Additional third-party notices and licenses are preserved in LICENSE, app/src/main/assets/licenses/third_party_notices.txt, and app/src/main/cpp/third_party/NOTICE.md.
+
+Fiqo Music Fork Repository:
+- https://github.com/mushfiq773/Mochy-Music
+
+Non-Affiliation Disclaimer:
+Fiqo Music is an independent open-source fork. It is not affiliated with, endorsed by, or sponsored by YouTube, YouTube Music, Google, Spotify, Apple, Last.fm, Shazam, Discord, or any other third-party service or rights holder. All trademarks, logos, and product names belong to their respective owners.
