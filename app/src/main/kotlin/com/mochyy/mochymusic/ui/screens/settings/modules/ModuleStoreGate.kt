@@ -141,7 +141,7 @@ private fun WelcomeContent(name: String, scroll: ScrollState) {
 @Composable
 private fun WelcomeArt(modifier: Modifier) {
     Image(
-        rememberResourcePainter(R.drawable.module_store_welcome), null,
+        rememberResourcePainter(R.drawable.ic_fiqo_badge), null,
         contentScale = ContentScale.Crop,
         modifier = modifier.drawWithCache {
             val fade = Brush.verticalGradient(0.5f to Color.Transparent, 1f to WelcomeSurface)

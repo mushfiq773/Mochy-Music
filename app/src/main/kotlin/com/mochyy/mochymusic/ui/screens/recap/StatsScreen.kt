@@ -366,7 +366,7 @@ fun StatsScreen(navController: NavController) {
         ) {
             Box(contentAlignment = Alignment.CenterStart) {
                 Icon(
-                    painter = painterResource(R.drawable.ic_mochy_mark),
+                    painter = painterResource(R.drawable.ic_fiqo_mark),
                     contentDescription = stringResource(R.string.app_name),
                     tint = Color.White,
                     modifier =

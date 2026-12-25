@@ -22,6 +22,7 @@ import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
 import androidx.palette.graphics.Palette
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
@@ -31,28 +32,29 @@ import com.mochyy.mochymusic.modules.skin.ActiveSkin
 import com.mochyy.mochymusic.modules.skin.ActiveTheme
 import com.mochyy.mochymusic.ui.component.FlickerTap
 
-val DefaultThemeColor = Color(0xFF8E8E8E)
+val DefaultThemeColor = Color(0xFF6EE7F9)
 
-// mochy renders dark only, the light palette was never finished since large parts of the ui hardcode white text and dark glass so on a light mode phone the app looked broken rather than light, pinned here as one switch instead of being decided at every call site
+// Fiqo Music renders dark only with a Studio Obsidian & Ice-Cyan palette
 const val ForceDarkTheme = true
 
 // hoisted base palettes keep color scheme reference stability across recompositions
 private val DarkBaseColorScheme = darkColorScheme(
-    primary = Color(0xFFE0E0E0),
-    onPrimary = Color.Black,
-    primaryContainer = Color(0xFF333333),
-    onPrimaryContainer = Color.White,
-    secondary = Color(0xFFB0B0B0),
-    onSecondary = Color.Black,
-    secondaryContainer = Color(0xFF2C2C2C),
-    onSecondaryContainer = Color.White,
-    background = Color.Black,
-    onBackground = Color.White,
-    surface = Color.Black,
-    onSurface = Color.White,
-    surfaceVariant = Color(0xFF1A1A1A),
-    onSurfaceVariant = Color.White,
-    surfaceTint = Color.Black,
+    primary = Color(0xFF6EE7F9),
+    onPrimary = Color(0xFF03191F),
+    primaryContainer = Color(0xFF0F3844),
+    onPrimaryContainer = Color(0xFFC7F6FE),
+    secondary = Color(0xFFA8B8C8),
+    onSecondary = Color(0xFF0D141C),
+    secondaryContainer = Color(0xFF1B2430),
+    onSecondaryContainer = Color(0xFFE6EEF6),
+    background = Color(0xFF080B12),
+    onBackground = Color(0xFFF1F5F9),
+    surface = Color(0xFF0D121B),
+    onSurface = Color(0xFFF1F5F9),
+    surfaceVariant = Color(0xFF161E2B),
+    onSurfaceVariant = Color(0xFFB8C7D9),
+    outline = Color(0xFF2A3648),
+    surfaceTint = Color(0xFF0D121B),
 )
 
 private val LightBaseColorScheme = lightColorScheme(
@@ -137,7 +139,13 @@ fun Bitmap.extractGradientColors(): List<Color> {
         listOf(Color(0xFF595959), Color(0xFF0D0D0D))
 }
 
-private val DefaultShapes = Shapes()
+private val DefaultShapes = Shapes(
+    extraSmall = RoundedCornerShape(6.dp),
+    small = RoundedCornerShape(10.dp),
+    medium = RoundedCornerShape(16.dp),
+    large = RoundedCornerShape(24.dp),
+    extraLarge = RoundedCornerShape(30.dp),
+)
 
 // material's own cards, sheets, fields and dialogs under a theme that squares every corner
 private val SquareShapes = Shapes(

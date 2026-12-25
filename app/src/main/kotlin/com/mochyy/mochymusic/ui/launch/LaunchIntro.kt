@@ -253,7 +253,8 @@ fun LaunchIntroOverlay(
     if (state.done) return
     val ready by rememberUpdatedState(essentialsReady)
     val currentHold by rememberUpdatedState(hold)
-    val art = remember { LaunchMarkArt() }
+    val context = LocalContext.current
+    val art = remember(context) { LaunchMarkArt(context) }
     val context = LocalContext.current
     // read once for the first frame: it has to match what the splash showed
     val iconArt = remember { state.icon?.let { LaunchIconArt(context, it) } }
@@ -424,69 +425,30 @@ private fun Density.placementAt(state: LaunchIntroState, size: IntSize): MarkPla
     return MarkPlacement(origin = pivot - Pivot * unit, unit = unit)
 }
 
-/** the two marks, in the splash drawable's units, ready to draw at any scale */
-private class LaunchMarkArt {
-    private val triangle = path(
-        "M163.5 96.3493C180.167 105.972 180.167 130.028 163.5 139.651L108 171.694C91.3333 181.316 " +
-            "70.5 169.288 70.5 150.043V85.9569C70.5 66.7119 91.3333 54.6838 108 64.3063L163.5 96.3493Z"
-    )
-    // the face: the little chevron and the smile under it
-    private val face = path("M97 112L108.5 98L120 112M110.325 125C111.871 133.439 121.868 148.704 142.944 149.92")
+/** the Fiqo Music logo marks, in the splash drawable's units, ready to draw at any scale */
+private class LaunchMarkArt(context: Context) {
     private val mask = Path().apply { addCircle(Pivot.x, Pivot.y, SplashMaskRadius, Path.Direction.CW) }
-
-    // ic_splash_mark: a white shape with a dark outline and a dark face
-    private val fill = paint(android.graphics.Color.WHITE) { style = Paint.Style.FILL }
-    private val darkOutline = paint(0xFF212121.toInt()) {
-        style = Paint.Style.STROKE
-        strokeWidth = 19f
-        strokeJoin = Paint.Join.ROUND
+    private val filledLogo = ContextCompat.getDrawable(context, com.mochyy.mochymusic.R.drawable.ic_fiqo_splash)?.mutate()?.apply {
+        setBounds(ArtBounds.left.toInt(), ArtBounds.top.toInt(), ArtBounds.right.toInt(), ArtBounds.bottom.toInt())
     }
-    private val darkFace = paint(0xFF212121.toInt()) {
-        style = Paint.Style.STROKE
-        strokeWidth = 11f
-        strokeCap = Paint.Cap.ROUND
-        strokeJoin = Paint.Join.ROUND
-    }
-
-    // ic_mochy_mark: the same outline and face, white, nothing filled
-    private val lightOutline = paint(android.graphics.Color.WHITE) {
-        style = Paint.Style.STROKE
-        strokeWidth = 19f
-        strokeJoin = Paint.Join.ROUND
-    }
-    private val lightFace = paint(android.graphics.Color.WHITE) {
-        style = Paint.Style.STROKE
-        strokeWidth = 11f
-        strokeCap = Paint.Cap.ROUND
-        strokeJoin = Paint.Join.ROUND
+    private val outlineLogo = ContextCompat.getDrawable(context, com.mochyy.mochymusic.R.drawable.ic_fiqo_mark)?.mutate()?.apply {
+        setBounds(ArtBounds.left.toInt(), ArtBounds.top.toInt(), ArtBounds.right.toInt(), ArtBounds.bottom.toInt())
     }
 
     fun draw(canvas: android.graphics.Canvas, filledAlpha: Float, outlineAlpha: Float, filledScale: Float = 1f) {
-        // each mark is faded as a whole, so its overlapping strokes never show through each other
         if (filledAlpha > 0.002f) {
             canvas.saveLayerAlpha(LayerBounds, (filledAlpha * 255f).toInt())
             canvas.scale(filledScale, filledScale, Pivot.x, Pivot.y)
             canvas.clipPath(mask)
-            canvas.drawPath(triangle, fill)
-            canvas.drawPath(triangle, darkOutline)
-            canvas.drawPath(face, darkFace)
+            filledLogo?.draw(canvas)
             canvas.restore()
         }
         if (outlineAlpha > 0.002f) {
             canvas.saveLayerAlpha(ArtBounds, (outlineAlpha * 255f).toInt())
-            canvas.drawPath(triangle, lightOutline)
-            canvas.drawPath(face, lightFace)
+            outlineLogo?.draw(canvas)
             canvas.restore()
         }
     }
-
-    private fun path(data: String): Path = PathParser.createPathFromPathData(data)
-
-    private inline fun paint(color: Int, setup: Paint.() -> Unit) =
-        Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            this.color = color
-            setup()
-        }
 }
 
 /** the launcher icon as the splash drew it: its background and art through a circle, in splash units */

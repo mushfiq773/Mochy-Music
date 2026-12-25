@@ -918,7 +918,7 @@ fun ProfileScreen(navController: NavController) {
                         }
                         Spacer(Modifier.height(12.dp))
                         MascotBannerCard(
-                            mascotRes = R.drawable.mochy_box,
+                            mascotRes = R.drawable.ic_fiqo_badge,
                             title = stringResource(R.string.profile_module_store),
                             onClick = {
                                 navController.navigate(
@@ -961,7 +961,7 @@ fun ProfileScreen(navController: NavController) {
                         }
                         Spacer(Modifier.height(12.dp))
                         MascotBannerCard(
-                            mascotRes = R.drawable.mochy_discord,
+                            mascotRes = R.drawable.ic_fiqo_badge,
                             eyebrow = stringResource(R.string.profile_join_bar_eyebrow),
                             title = stringResource(R.string.profile_join_bar_title),
                             contentDescription = stringResource(R.string.profile_discord_cd),
@@ -1026,7 +1026,7 @@ fun ProfileScreen(navController: NavController) {
                         .padding(start = HomeContentInset, end = HomeContentInset, top = statusBarTop + TopBarLogoTop),
                 ) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_mochy_mark),
+                        painter = painterResource(R.drawable.ic_fiqo_mark),
                         contentDescription = stringResource(R.string.app_name),
                         tint = Color.White,
                         modifier = Modifier
@@ -1401,7 +1401,7 @@ private fun VersionCard(
             Column(modifier = Modifier.fillMaxWidth()) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_mochy_mark),
+                        painter = painterResource(R.drawable.ic_fiqo_mark),
                         contentDescription = null,
                         tint = Color(0xFFA0A0A0),
                         modifier = Modifier.size(width = 16.dp, height = 17.5.dp),

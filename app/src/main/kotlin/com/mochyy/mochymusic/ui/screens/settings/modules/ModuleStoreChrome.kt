@@ -138,7 +138,7 @@ internal fun StoreChrome(
 internal fun StoreTitle(person: FeedPerson?, modifier: Modifier = Modifier) {
     Row(modifier.fillMaxWidth().padding(horizontal = StorePadding).padding(bottom = 22.dp), verticalAlignment = Alignment.Bottom) {
         Column(Modifier.weight(1f)) {
-            Icon(painterResource(R.drawable.ic_mochy_mark), contentDescription = null, tint = Color.White, modifier = Modifier.size(34.dp))
+            Icon(painterResource(R.drawable.ic_fiqo_mark), contentDescription = null, tint = Color.White, modifier = Modifier.size(34.dp))
             Text(
                 stringResource(R.string.module_store_title),
                 color = Color.White, fontFamily = InterFontFamily, fontWeight = FontWeight.Black, fontSize = 44.sp, lineHeight = 46.sp, letterSpacing = (-1.6).sp,

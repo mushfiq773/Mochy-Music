@@ -381,7 +381,7 @@ internal fun RewrapShareCard(
                     horizontalArrangement = Arrangement.spacedBy(dp(7f)),
                 ) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_mochy_mark),
+                        painter = painterResource(R.drawable.ic_fiqo_mark),
                         contentDescription = null,
                         tint = Color.White.copy(alpha = 0.62f),
                         modifier = Modifier.size(dp(23f), dp(25f)),

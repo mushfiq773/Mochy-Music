@@ -515,7 +515,7 @@ fun MochySettingsScreen(navController: NavController, pane: SettingsPane? = null
             titleContent = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_mochy_mark),
+                        painter = painterResource(R.drawable.ic_fiqo_mark),
                         contentDescription = stringResource(R.string.app_name),
                         tint = Color.White,
                         modifier = Modifier.size(SettingsMarkSize),

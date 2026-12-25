@@ -163,7 +163,7 @@ internal fun BoxScope.MochyPhoneScreen() {
         contentAlignment = Alignment.Center,
     ) {
         Icon(
-            painter = painterResource(R.drawable.ic_mochy_mark),
+            painter = painterResource(R.drawable.ic_fiqo_mark),
             contentDescription = null,
             tint = Color.White.copy(alpha = 0.92f),
             modifier = Modifier

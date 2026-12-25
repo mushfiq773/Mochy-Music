@@ -137,7 +137,7 @@ fun SettingsPanePlaceholder() {
             modifier = Modifier.padding(horizontal = 40.dp),
         ) {
             Icon(
-                painter = painterResource(R.drawable.ic_mochy_mark),
+                painter = painterResource(R.drawable.ic_fiqo_mark),
                 contentDescription = null,
                 tint = Color.White.copy(alpha = 0.35f),
                 modifier = Modifier.size(40.dp),

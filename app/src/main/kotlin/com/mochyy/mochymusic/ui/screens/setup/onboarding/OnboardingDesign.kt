@@ -57,17 +57,17 @@ import com.mochyy.mochymusic.ui.component.RemoteFocus
 import com.mochyy.mochymusic.ui.theme.RoundedCornerShape
 
 internal object Onb {
-    val Page = Color(0xFF1C1C1C)
-    val Card = Color(0xFF2C2C2C)
-    val CardPressed = Color(0xFF353535)
-    val Field = Color(0xFF2C2C2C)
-    val Title = Color.White
-    val Subtitle = Color(0xFFBDBDBD)
-    val Muted = Color(0xFF8C8C8C)
-    val Faint = Color(0xFF6A6A6A)
-    val ButtonPrimary = Color(0xFF5E5E5E)
-    val ButtonSecondary = Color(0xFF353535)
-    val Badge = Color(0xFFD9D9D9)
+    val Page = Color(0xFF070B12)
+    val Card = Color(0xFF111827)
+    val CardPressed = Color(0xFF1A2438)
+    val Field = Color(0xFF111827)
+    val Title = Color(0xFFF1F5F9)
+    val Subtitle = Color(0xFFB8C7D9)
+    val Muted = Color(0xFF7D8FA3)
+    val Faint = Color(0xFF56667A)
+    val ButtonPrimary = Color(0xFF1B5366)
+    val ButtonSecondary = Color(0xFF161E2B)
+    val Badge = Color(0xFF6EE7F9)
 
     /** wider than this and pages stop growing, centred, so a tablet doesn't get 1000dp lines */
     val MaxContentWidth = 560.dp

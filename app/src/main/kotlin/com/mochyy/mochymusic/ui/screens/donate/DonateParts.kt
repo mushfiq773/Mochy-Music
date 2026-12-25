@@ -51,7 +51,7 @@ internal fun DonateCharacter(width: Dp, modifier: Modifier = Modifier, overlapBe
     val context = LocalContext.current
     val request = remember(context) {
         ImageRequest.Builder(context)
-            .data(R.drawable.donate_character)
+            .data(R.drawable.ic_fiqo_badge)
             .crossfade(true)
             .build()
     }

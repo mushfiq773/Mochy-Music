@@ -510,7 +510,7 @@ internal fun RecapBackdropLayer(source: BackdropSource, giantSeconds: () -> Doub
 @Composable
 internal fun RecapWatermark(modifier: Modifier, bottom: Dp) {
     Icon(
-        painter = painterResource(R.drawable.ic_mochy_mark),
+        painter = painterResource(R.drawable.ic_fiqo_mark),
         contentDescription = null,
         tint = Color.White.copy(alpha = 0.42f),
         modifier = modifier

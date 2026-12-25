@@ -243,7 +243,7 @@ fun ExperimentalSettingsScreen(navController: NavController) {
                         SettingsItem(
                             title = { Text(stringResource(R.string.experimental_rewarp_title)) },
                             highlightKey = "Rewarp",
-                            icon = painterResource(R.drawable.ic_mochy_mark),
+                            icon = painterResource(R.drawable.ic_fiqo_mark),
                             iconShape = com.mochyy.mochymusic.ui.theme.CircleShape,
                             onClick = { sheetState.showRewarpStory(anytime = true) },
                         )
