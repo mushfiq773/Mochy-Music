@@ -255,7 +255,6 @@ fun LaunchIntroOverlay(
     val currentHold by rememberUpdatedState(hold)
     val context = LocalContext.current
     val art = remember(context) { LaunchMarkArt(context) }
-    val context = LocalContext.current
     // read once for the first frame: it has to match what the splash showed
     val iconArt = remember { state.icon?.let { LaunchIconArt(context, it) } }
 
